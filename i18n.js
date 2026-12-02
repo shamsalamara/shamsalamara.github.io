@@ -34,7 +34,7 @@
           sam: ['Sam Akhzari','MEP Designer','MA Electrical Engineering · IAU Tehran Central Branch'],
           lina: ['Lina El Hajj','Interior Designer','BA Interior Design · Tripoli Manar University']
         },
-        coreTeam: 'Core team', collaborators: 'Collaborators', teamMember: 'Team member', profileSoon: 'Profile coming soon', comingSoon: 'Coming soon',
+        collaborators: 'Collaborators', teamMember: 'Team member', profileSoon: 'Profile coming soon', comingSoon: 'Coming soon',
         organisations: 'ORGANISATIONS WE HAVE WORKED WITH', contactEyebrow: 'CONTACT US',
         contactTitle: 'EVERY PLACE BEGINS\nWITH A CONVERSATION.', dubai: 'DUBAI / UAE & GCC', iran: 'IRAN', callWhatsapp: 'Call & WhatsApp', email: 'EMAIL',
         instagramKicker: 'LATEST FROM THE STUDIO', followInstagram: 'Follow us on Instagram', seeMore: 'See more +',
@@ -95,7 +95,7 @@
           sam: ['سام اخذری','طراح MEP','کارشناسی ارشد مهندسی برق · دانشگاه آزاد اسلامی تهران مرکزی'],
           lina: ['لینا الحاج','طراح داخلی','کارشناسی طراحی داخلی · دانشگاه المنار طرابلس']
         },
-        coreTeam: 'تیم اصلی', collaborators: 'همکاران', teamMember: 'عضو تیم', profileSoon: 'اطلاعات به‌زودی تکمیل می‌شود', comingSoon: 'به‌زودی',
+        collaborators: 'همکاران', teamMember: 'عضو تیم', profileSoon: 'اطلاعات به‌زودی تکمیل می‌شود', comingSoon: 'به‌زودی',
         organisations: 'سازمان‌هایی که با آن‌ها همکاری کرده‌ایم', contactEyebrow: 'تماس با ما',
         contactTitle: 'هر مکانی\nبا یک گفت‌وگو آغاز می‌شود.', dubai: 'دبی / امارات و کشورهای شورای همکاری خلیج فارس', iran: 'ایران', callWhatsapp: 'تماس و واتساپ', email: 'ایمیل',
         instagramKicker: 'تازه‌های استودیو', followInstagram: 'ما را در اینستاگرام دنبال کنید', seeMore: 'مشاهده بیشتر +',
@@ -156,7 +156,7 @@
           sam: ['سام أخزاري','مصمم MEP','ماجستير هندسة كهربائية · جامعة آزاد الإسلامية، فرع طهران المركزي'],
           lina: ['لينا الحاج','مصممة داخلية','بكالوريوس تصميم داخلي · جامعة المنار، طرابلس']
         },
-        coreTeam: 'الفريق الأساسي', collaborators: 'المتعاونون', teamMember: 'عضو الفريق', profileSoon: 'تُضاف المعلومات قريباً', comingSoon: 'قريباً',
+        collaborators: 'المتعاونون', teamMember: 'عضو الفريق', profileSoon: 'تُضاف المعلومات قريباً', comingSoon: 'قريباً',
         organisations: 'جهات تعاونّا معها', contactEyebrow: 'اتصل بنا',
         contactTitle: 'كل مكان يبدأ\nبحوار.', dubai: 'دبي / الإمارات ودول مجلس التعاون الخليجي', iran: 'إيران', callWhatsapp: 'اتصال وواتساب', email: 'البريد الإلكتروني',
         instagramKicker: 'أحدث أخبار الاستوديو', followInstagram: 'تابعونا على إنستغرام', seeMore: 'شاهد المزيد +',

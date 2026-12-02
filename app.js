@@ -432,9 +432,7 @@ function applyMainLanguage() {
     $('.director').append(ceoProfileLink);
   }
   ceoProfileLink.textContent = text.ceoMore;
-  const rosterHeadings = document.querySelectorAll('.roster > h3');
-  rosterHeadings[0].textContent = text.coreTeam;
-  rosterHeadings[1].textContent = text.collaborators;
+  $('.roster > h3').textContent = text.collaborators;
   document.querySelectorAll('[data-profile]').forEach(card => {
     const profile = text.teamProfiles[card.dataset.profile];
     if (!profile) return;
