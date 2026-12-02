@@ -323,6 +323,7 @@ html[lang=fa] body,html[lang=ar] body,html[lang=fa] body *,html[lang=ar] body *{
 .service-detail{min-height:calc(100svh - 157px)}
 .team-gallery{opacity:1;transform:none;filter:none}
 .core-roster{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px;margin-inline:auto;gap:26px}
+.core-roster>.member:only-child{grid-column:2}
 .portrait-empty,.collaborator .portrait-empty{aspect-ratio:4/5;overflow:hidden;background:#e3e3e3;border-color:#ffffff38}
 .portrait-empty img,.core-roster .member:first-child .portrait-empty img{width:100%;height:100%;object-fit:cover;object-position:center}
 .member,.collaborator{text-align:center;min-width:0}
@@ -441,9 +442,6 @@ html[lang=en] .section-heading h2,html[lang=en] .contact-top h2,html[lang=en] .s
 .hero-image figcaption#hero-meta{display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:80%;line-height:1.4}
 .hero-project-name{font-size:clamp(.82rem,1.1vw,1rem);letter-spacing:.09em}
 .hero-project-location{font-size:.7rem;letter-spacing:.13em}
-.member[data-profile="negin"] .portrait-empty{position:relative}
-.member[data-profile="negin"] .portrait-empty img{position:absolute;bottom:0;right:0;width:100%;height:94%;object-fit:contain;object-position:right bottom}
-.member[data-profile="sina"] .portrait-empty img{transform:translateY(3.5%)}
 @media(max-width:650px){
   .header{background-size:auto,270px 270px}
   .hero-slide:nth-child(n) img{object-position:center}

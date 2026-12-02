@@ -431,6 +431,45 @@
       ]
     },
     {
+      "id": "eastman-sport-retail",
+      "name": "EASTMAN SPORT RETAIL",
+      "location": "Azizi Beachfront, Dubai, UAE",
+      "year": "2026",
+      "description": "Interior design for Eastman Sport Retail at Azizi Beachfront in Dubai, UAE.",
+      "image": "assets/eastman-sport-retail-thumb.webp",
+      "gallery": [
+        "assets/eastman-sport-retail-01.webp",
+        "assets/eastman-sport-retail-02.webp",
+        "assets/eastman-sport-retail-03.webp",
+        "assets/eastman-sport-retail-04.webp",
+        "assets/eastman-sport-retail-05.webp",
+        "assets/eastman-sport-retail-06.webp",
+        "assets/eastman-sport-retail-07.webp",
+        "assets/eastman-sport-retail-08.webp",
+        "assets/eastman-sport-retail-09.webp",
+        "assets/eastman-sport-retail-10.webp",
+        "assets/eastman-sport-retail-11.webp",
+        "assets/eastman-sport-retail-13.webp",
+        "assets/eastman-sport-retail-14.webp"
+      ],
+      "galleryMobile": [
+        "assets/gallery-mobile/eastman-sport-retail-01-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-02-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-03-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-04-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-05-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-06-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-07-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-08-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-09-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-10-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-11-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-13-960.webp",
+        "assets/gallery-mobile/eastman-sport-retail-14-960.webp"
+      ],
+      "sortOrder": 1
+    },
+    {
       "id": "cafe",
       "name": "66 Cafe",
       "location": "Muscat, Oman",

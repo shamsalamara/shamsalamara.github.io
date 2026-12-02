@@ -31,7 +31,10 @@ let suppressHeroClick = false;
 const heroImageReady = new WeakMap();
 
 const isGccProject = project => /,\s*(UAE|Qatar|Oman)$/i.test(project.location);
-const priorityProjectSort = (a, b) => Number(isGccProject(b)) - Number(isGccProject(a)) || Number(b.year) - Number(a.year) || a.name.localeCompare(b.name);
+const priorityProjectSort = (a, b) => Number(isGccProject(b)) - Number(isGccProject(a))
+  || Number(b.year) - Number(a.year)
+  || (a.sortOrder ?? 0) - (b.sortOrder ?? 0)
+  || a.name.localeCompare(b.name);
 
 function updateHeroPresentation() {
   heroSurface?.toggleAttribute('data-hero-title-position', heroSlides[heroIndex]?.dataset.mobileTitlePosition === 'raised');
@@ -162,15 +165,12 @@ if (ceoNavigationLink) ceoNavigationLink.href = 'ceo.html';
 
 const teamProfiles = {
   core: [
-    ['abolfazl','assets/profile-abolfazl-jafarpour-v2.jpg'],
-    ['negin','assets/profile-negin-raoufi-v2.webp'],
-    ['sina','assets/profile-sina-pakand.webp']
+    ['abolfazl','assets/profile-abolfazl-jafarpour-v2.jpg']
   ],
   collaborators: [
     ['mahshad','assets/profile-mahshad-rouzbahani.webp'],
     ['sara','assets/profile-sara-eyvaznezhad.webp'],
     ['lina','assets/profile-lina-el-hajj.jpg'],
-    ['saleh','assets/profile-saleh-ansari.webp'],
     ['nizar','assets/profile-nizar-jabbar.webp'],
     ['sam','assets/profile-sam-akhzari.webp']
   ]
@@ -237,7 +237,7 @@ dialog.addEventListener('keydown', event => {
 
 const groupIds = {
   architecture: ["hayat", "mataam-kish-restaurant", "lulu", "chandal", "taleqan", "beyt-al-atr", "chabahar", "amiri", "kish", "kish-turtle-monitoring-site"],
-  interior: ["villa-ras", "dhaid", "bath", "medore", "cafe", "majlis-house", "marina-office", "jumeirah-villa", "villa-persia", "villa-morocco", "dashtestan-judiciary", "madinat-jumeirah-living-lamma-4"],
+  interior: ["villa-ras", "eastman-sport-retail", "dhaid", "bath", "medore", "cafe", "majlis-house", "marina-office", "jumeirah-villa", "villa-persia", "villa-morocco", "dashtestan-judiciary", "madinat-jumeirah-living-lamma-4"],
   urban: ["kish-touristic-path", "bushehr"],
   landscape: ["mashe-mosque-landscape"]
 };

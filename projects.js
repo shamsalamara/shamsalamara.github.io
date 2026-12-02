@@ -1,12 +1,15 @@
 const categoryIds = {
   architecture: ["hayat", "mataam-kish-restaurant", "lulu", "chandal", "taleqan", "beyt-al-atr", "chabahar", "amiri", "kish", "kish-turtle-monitoring-site"],
-  interior: ["villa-ras", "dhaid", "bath", "medore", "cafe", "majlis-house", "marina-office", "jumeirah-villa", "villa-persia", "villa-morocco", "dashtestan-judiciary", "madinat-jumeirah-living-lamma-4"],
+  interior: ["villa-ras", "eastman-sport-retail", "dhaid", "bath", "medore", "cafe", "majlis-house", "marina-office", "jumeirah-villa", "villa-persia", "villa-morocco", "dashtestan-judiciary", "madinat-jumeirah-living-lamma-4"],
   urban: ["kish-touristic-path", "bushehr"],
   landscape: ["mashe-mosque-landscape"]
 };
 
 const isGccProject = project => /,\s*(UAE|Qatar|Oman)$/i.test(project.location);
-const priorityProjectSort = (a, b) => Number(isGccProject(b)) - Number(isGccProject(a)) || Number(b.year) - Number(a.year) || a.name.localeCompare(b.name);
+const priorityProjectSort = (a, b) => Number(isGccProject(b)) - Number(isGccProject(a))
+  || Number(b.year) - Number(a.year)
+  || (a.sortOrder ?? 0) - (b.sortOrder ?? 0)
+  || a.name.localeCompare(b.name);
 
 const params = new URLSearchParams(location.search);
 const key = categoryIds[params.get('category')] ? params.get('category') : 'architecture';
